@@ -1,0 +1,371 @@
+# depslib dependency file v1.0
+1763141327 source:a:\study\mp_c_2025\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1764207526 source:c:\users\lenovo\desktop\project-c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jeu.h"
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+	"jeu.c"
+	"joueur.c"
+	"distributeur.c"
+	"combinaison.c"
+	"score.c"
+	"bonbon.c"
+
+1763764306 c:\users\lenovo\desktop\project-c\jeu.h
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+
+1763764206 c:\users\lenovo\desktop\project-c\joueur.h
+
+1763766328 c:\users\lenovo\desktop\project-c\distributeur.h
+	"bonbon.h"
+
+1763764161 c:\users\lenovo\desktop\project-c\bonbon.h
+
+1763764252 c:\users\lenovo\desktop\project-c\combinaison.h
+
+1763764283 c:\users\lenovo\desktop\project-c\score.h
+
+1764207466 c:\users\lenovo\desktop\project-c\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1763805594 c:\users\lenovo\desktop\project-c\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+
+1763768866 c:\users\lenovo\desktop\project-c\distributeur.c
+	"distributeur.h"
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1763768328 c:\users\lenovo\desktop\project-c\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+
+1764206784 c:\users\lenovo\desktop\project-c\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+
+1763768181 c:\users\lenovo\desktop\project-c\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1764282403 source:c:\users\abdel\desktop\project-c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jeu.h"
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+	"jeu.c"
+	"joueur.c"
+	"distributeur.c"
+	"combinaison.c"
+	"score.c"
+	"bonbon.c"
+
+1763731906 c:\users\abdel\desktop\project-c\jeu.h
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+
+1763731806 c:\users\abdel\desktop\project-c\joueur.h
+
+1763733928 c:\users\abdel\desktop\project-c\distributeur.h
+	"bonbon.h"
+
+1763731760 c:\users\abdel\desktop\project-c\bonbon.h
+
+1763731852 c:\users\abdel\desktop\project-c\combinaison.h
+
+1763731882 c:\users\abdel\desktop\project-c\score.h
+
+1764281246 c:\users\abdel\desktop\project-c\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1763773194 c:\users\abdel\desktop\project-c\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+
+1763736466 c:\users\abdel\desktop\project-c\distributeur.c
+	"distributeur.h"
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1763735928 c:\users\abdel\desktop\project-c\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+
+1764174384 c:\users\abdel\desktop\project-c\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+
+1763735780 c:\users\abdel\desktop\project-c\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1764918531 source:c:\users\lenovo\downloads\projt taa momen\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jeu.h"
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+	"jeu.c"
+	"joueur.c"
+	"distributeur.c"
+	"combinaison.c"
+	"score.c"
+	"bonbon.c"
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\jeu.h
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\joueur.h
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\distributeur.h
+	"bonbon.h"
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\bonbon.h
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\combinaison.h
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\score.h
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\distributeur.c
+	"distributeur.h"
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+
+1764918531 c:\users\lenovo\downloads\projt taa momen\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1764949274 source:c:\users\msi\downloads\lel video\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jeu.h"
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+	"jeu.c"
+	"joueur.c"
+	"distributeur.c"
+	"combinaison.c"
+	"score.c"
+	"bonbon.c"
+
+1764947733 c:\users\msi\downloads\lel video\jeu.h
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+
+1764947733 c:\users\msi\downloads\lel video\joueur.h
+
+1764947732 c:\users\msi\downloads\lel video\distributeur.h
+	"bonbon.h"
+
+1764947732 c:\users\msi\downloads\lel video\bonbon.h
+
+1764947732 c:\users\msi\downloads\lel video\combinaison.h
+
+1764947733 c:\users\msi\downloads\lel video\score.h
+
+1764947733 c:\users\msi\downloads\lel video\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1764947733 c:\users\msi\downloads\lel video\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+
+1764947732 c:\users\msi\downloads\lel video\distributeur.c
+	"distributeur.h"
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1764950361 c:\users\msi\downloads\lel video\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+
+1764947733 c:\users\msi\downloads\lel video\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+
+1764947732 c:\users\msi\downloads\lel video\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+
+1766082742 source:e:\downloads\lel video\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"jeu.h"
+	"score.h"
+	"joueur.h"
+	"bonbon.h"
+	"combinaison.h"
+	"distributeur.h"
+
+1766078746 e:\downloads\lel video\jeu.h
+	"joueur.h"
+	"distributeur.h"
+	"combinaison.h"
+	"score.h"
+	"bonbon.h"
+
+1766078452 e:\downloads\lel video\joueur.h
+
+1766083961 e:\downloads\lel video\distributeur.h
+	"bonbon.h"
+
+1766088736 e:\downloads\lel video\bonbon.h
+
+1766078396 e:\downloads\lel video\combinaison.h
+
+1766078473 e:\downloads\lel video\score.h
+
+1766078310 e:\downloads\lel video\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1766078335 e:\downloads\lel video\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+
+1766078285 e:\downloads\lel video\distributeur.c
+	"distributeur.h"
+	<stdio.h>
+	<stdlib.h>
+
+1766078260 e:\downloads\lel video\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+	<stdlib.h>
+
+1766078359 e:\downloads\lel video\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+
+1766078228 e:\downloads\lel video\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
+1766078260 source:e:\downloads\lel video\combinaison.c
+	"combinaison.h"
+	<stdio.h>
+	<stdlib.h>
+
+1766085013 source:e:\downloads\lel video\distributeur.c
+	"distributeur.h"
+	<stdio.h>
+	<stdlib.h>
+
+1766089731 source:e:\downloads\lel video\bonbon.c
+	"bonbon.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
+1766085012 source:e:\downloads\lel video\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1766082553 source:e:\downloads\lel video\joueur.c
+	"joueur.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
+1766082566 source:e:\downloads\lel video\score.c
+	"score.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
